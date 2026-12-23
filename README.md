@@ -62,9 +62,9 @@
 
 ### 🌍 [Годинник-мапа](https://juv4uk.github.io/WSM-24/)
 
-<a href="https://juv4uk.github.io/WSM-24/"><img src="https://raw.githubusercontent.com/juv4uk/WSM-24/main/hodynnyk/tsyferblat.svg" width="300" alt="Годинник, у якому обертається Земля: 12 і Сонце вгорі, 00 унизу, Південний полюс посередині"></a>
+<a href="https://juv4uk.github.io/WSM-24/"><img src="https://raw.githubusercontent.com/juv4uk/WSM-24/main/hodynnyk/tsyferblat.svg" width="300" alt="Годинник, у якому циферблат є мапою світу: 12 угорі, 00 унизу, Південний полюс посередині"></a>
 
-Опівдні Сонце над головою, тому 12 угорі. Обертається Земля, і кожне місце стоїть навпроти свого часу. [Торкнися мапи й дізнайся, котра там година](https://juv4uk.github.io/WSM-24/).
+Опівдні Сонце над головою, тому 12 угорі. Циферблат тут мапа світу, а стрілка показує час за Гринвічем. [Торкнися мапи й дізнайся, котра там година](https://juv4uk.github.io/WSM-24/).
 
 </td>
 </tr>
